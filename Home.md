@@ -1,0 +1,17 @@
+Welcome to the marketdatainterface wiki!
+
+# 上海证券交易所
+
+官网地址：http://www.sse.com.cn
+
+数据接口：服务->交易服务->交易技术支持专区->技术文档
+
+         http://www.sse.com.cn/services/tradingservice/tradingtech/technical/data/
+
+# 上证所信息网络有限公司
+
+官网地址：http://www.sseinfo.com
+
+数据接口：首页->产品服务-> 行情产品-> 选择一个产品（如Level2）； 在页面上查找“业务申请”，点击“ 业务文档"
+
+         https://ic.sseinfo.com/businessDoc
