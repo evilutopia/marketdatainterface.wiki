@@ -20,4 +20,15 @@ Welcome to the marketdatainterface wiki!
 
 * https://ic.sseinfo.com/businessDoc
 
+# 上海期货信息技术有限公司
+
+官网地址：http://www.sfit.com.cn
+
+数据接口：
+
+* 首页->文档下载
+
+* http://www.sfit.com.cn/5_1_DocumentDown.htm
+
+
 
