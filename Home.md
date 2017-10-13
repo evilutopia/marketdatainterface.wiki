@@ -29,6 +29,7 @@ Welcome to the marketdatainterface wiki!
 * 首页->文档下载
 
 * http://www.sfit.com.cn/5_1_DocumentDown.htm
+* http://www.sfit.com.cn/5_2_DocumentDown.htm
 
 #  大商所
 
